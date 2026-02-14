@@ -1,4 +1,4 @@
-Public Class ArithmeticOperations{
+public class ArithmeticOperations{
 	int a=0,b=0;
 	public ArithmeticOperations(int a, int b){
 		this.a = a;
